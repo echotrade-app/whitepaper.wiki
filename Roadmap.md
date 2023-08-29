@@ -4,7 +4,7 @@
 gantt
     title ECTA Roadmap
     dateFormat  YYYY-MM-DD
-    tickInterval 14day
+    tickInterval 15day
     ECTA testnet : milestone, m1, 2023-08-20 ,
     Whitepaper Release : milestone, m2, 2023-09-9 ,
     ECTA Mainnet : milestone, m3, 2023-09-23 ,
@@ -14,7 +14,7 @@ gantt
     ICO_2 2.5% 0.06$ : ico2, 2023-12-1, 30d
     List ECTA in Exchanges : milestone, m5, 2023-12-30,
     First Profit Share: milestone, m6, 2023-12-30,
-   
+
 ```
 ## Task Checklist
 
