@@ -2,7 +2,7 @@
 
 The distribution of ECTA tokens is divided among different entities as follows:
 
-| Type       | Share | Locked                                |
+| Type       | Share | Escrowed                                |
 | ---------- | ----- | ------------------------------------- |
 | Investors  | 25%   | true (6 months lock, 2-year vesting) |
 | Company    | 20%   | true (6 months lock, 2-year vesting) |
