@@ -1,5 +1,3 @@
-# Tokenomics
-
 Total Token Supply : 100,000,000
 
 Token Digits : 6
