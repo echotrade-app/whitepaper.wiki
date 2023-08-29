@@ -4,7 +4,7 @@
 gantt
     title ECTA Roadmap
     dateFormat  YYYY-MM-DD
-    tickInterval 15day
+    
     ECTA testnet : milestone, m1, 2023-08-20 ,
     Whitepaper Release : milestone, m2, 2023-09-9 ,
     ECTA Mainnet : milestone, m3, 2023-09-23 ,
