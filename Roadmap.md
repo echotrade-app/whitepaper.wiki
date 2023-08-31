@@ -16,6 +16,7 @@ gantt
     First Profit Share: milestone, m6, 2023-12-30,
 
 ```
+
 ## Task Checklist
 
 - [ ] ECTA on Nile testnet
