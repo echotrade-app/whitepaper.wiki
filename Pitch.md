@@ -17,17 +17,18 @@ Investors are empowered to select their preferred baskets based on a range of pa
 ## Market
 
 ## Financial
-| month                            | 0      | 1        | 2        | 3        | 4          | 5          | 6          | 7          | 8           | 9           | 10          | 11          | 12          | 13          | 14          | 15           | 16           | 17           | 18           | 19           | 20           | 21           | 22           | 23           | 24           |
-| -------------------------------- | ------ | -------- | -------- | -------- | ---------- | ---------- | ---------- | ---------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-| Number of Investors              | 2      | 162      | 352      | 581      | 860        | 1,208      | 1,651      | 2,230      | 3,007       | 4,077       | 5,565       | 7,573       | 10,000      | 12,426      | 14,434      | 15,922       | 16,992       | 17,769       | 18,348       | 18,791       | 19,139       | 19,418       | 19,647       | 19,837       | 20,000       |
-| avg. investment Value per person | $500   | $895     | $1,291   | $1,687   | $2,083     | $2,479     | $2,875     | $3,270     | $3,666      | $4,062      | $4,458      | $4,854      | $5,250      | $5,645      | $6,041      | $6,437       | $6,833       | $7,229       | $7,625       | $8,020       | $8,416       | $8,812       | $9,208       | $9,604       | $10,000      |
-| Assets under Mangement per month | $1,000 | $144,990 | $454,432 | $980,147 | $1,791,380 | $2,994,632 | $4,746,625 | $7,292,100 | $11,023,662 | $16,560,774 | $24,808,770 | $36,759,342 | $52,500,000 | $70,144,770 | $87,195,794 | $102,489,914 | $116,106,336 | $128,452,101 | $139,903,500 | $150,703,820 | $161,073,824 | $171,111,416 | $180,909,576 | $190,514,548 | $200,000,000 |
-| Understimate Profit              | $20    | $2,900   | $9,089   | $19,603  | $35,828    | $59,893    | $94,933    | $145,842   | $220,473    | $331,215    | $496,175    | $735,187    | $1,050,000  | $1,402,895  | $1,743,916  | $2,049,798   | $2,322,127   | $2,569,042   | $2,798,070   | $3,014,076   | $3,221,476   | $3,422,228   | $3,618,192   | $3,810,291   | $4,000,000   |
-| Understimate ECTO Profit         | $1     | $145     | $454     | $980     | $1,791     | $2,995     | $4,747     | $7,292     | $11,024     | $16,561     | $24,809     | $36,759     | $52,500     | $70,145     | $87,196     | $102,490     | $116,106     | $128,452     | $139,904     | $150,704     | $161,074     | $171,111     | $180,910     | $190,515     | $200,000     |
-| ave Porfit                       | $40    | $5,800   | $18,177  | $39,206  | $71,655    | $119,785   | $189,865   | $291,684   | $440,946    | $662,431    | $992,351    | $1,470,374  | $2,100,000  | $2,805,791  | $3,487,832  | $4,099,597   | $4,644,253   | $5,138,084   | $5,596,140   | $6,028,153   | $6,442,953   | $6,844,457   | $7,236,383   | $7,620,582   | $8,000,000   |
-| avg ECTO Profit                  | $2     | $290     | $909     | $1,960   | $3,583     | $5,989     | $9,493     | $14,584    | $22,047     | $33,122     | $49,618     | $73,519     | $105,000    | $140,290    | $174,392    | $204,980     | $232,213     | $256,904     | $279,807     | $301,408     | $322,148     | $342,223     | $361,819     | $381,029     | $400,000     |
-| OverStimate Profit               | $120   | $17,399  | $54,532  | $117,618 | $214,966   | $359,356   | $569,595   | $875,052   | $1,322,839  | $1,987,293  | $2,977,052  | $4,411,121  | $6,300,000  | $8,417,372  | $10,463,495 | $12,298,790  | $13,932,760  | $15,414,252  | $16,788,420  | $18,084,458  | $19,328,859  | $20,533,370  | $21,709,149  | $22,861,746  | $24,000,000  |
-| OverStimate ECTO Profit          | $6     | $870     | $2,727   | $5,881   | $10,748    | $17,968    | $28,480    | $43,753    | $66,142     | $99,365     | $148,853    | $220,556    | $315,000    | $420,869    | $523,175    | $614,939     | $696,638     | $770,713     | $839,421     | $904,223     | $966,443     | $1,026,668   | $1,085,457   | $1,143,087   | $1,200,000   |
+
+Drawing from our comprehensive studies and meticulous research, our growth projections for both investors and ECTA's revenue are outlined below. For detailed numerical insights, please refer to [this link](https://docs.google.com/spreadsheets/d/17e_JzyNjLAhmHyg95optmKidv2ySa8w-kPGbMrYCFFw/edit?usp=sharing).
+
+Based on our average estimations, ECTA anticipates achieving an overall monthly revenue of approximately $400K. With a total token supply of 100M, this implies that if all tokens are staked, each token is expected to yield around 0.4 cents per month and 4.8 cents per year. This projected earning contributes to our initial token pricing strategy, set at 5 cents. In our ICO#1, we have chosen a conservative launch price of 3 cents, alongside a targeted volume of 2.5M tokens. In an optimistic scenario, after two years post-launch, each token could potentially generate a yearly return of 14.4 cents.
+
+These projections reflect our deep understanding of market dynamics and our commitment to building a sustainable and rewarding ecosystem for both our investors and the ECTA platform itself.
+
+![Number of Investors vs Month](https://github.com/echotrade-app/whitepaper/assets/20872780/05f0897e-0862-47ac-b804-a57dac49be2b)
+
+
+![avg ECTO Profit vs  month](https://github.com/echotrade-app/whitepaper/assets/20872780/4702e0db-8ec0-4d9e-92eb-95f47f7a520e)
+
 
 
 ## Vision
