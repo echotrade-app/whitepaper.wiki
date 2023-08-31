@@ -1,5 +1,7 @@
 ## HLD
 
+![EchoTrade.app HLD](https://github.com/echotrade-app/whitepaper/assets/20872780/eb952e9e-e13e-486c-a9b6-f4c323a2a321)
+
 ## Critical Flows
 
 ### Create Basket
@@ -19,6 +21,10 @@
 
 ### Basket Profit Sharing
 
+![Basket Profit Share Diagram](https://github.com/echotrade-app/whitepaper/assets/20872780/d016e021-0314-453d-a213-bb4aa141c25b)
+
+#### With Profit
+
 1. After the trader achieves profit through trading, they request a profit sharing event.
 2. EchoTrade validates the profit amount and creates a signature to trigger the profit sharing function.
 3. A history of trading activities, including positions and orders, is deployed on IPFS, and its CID is recorded.
@@ -27,7 +33,7 @@
 6. The Basket locks the queued funds awaiting participation in the profit sharing.
 7. The Basket releases requested funds from the locked amount for investors who wish to withdraw their main funds.
 
-### Basket Loss
+#### With Loss
 
 1. If the trader experiences losses through trading, they request a Lost Fund event.
 2. EchoTrade validates the lost amount and creates a signature to trigger the lost amount function.
