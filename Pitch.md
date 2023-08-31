@@ -26,12 +26,10 @@ These projections reflect our deep understanding of market dynamics and our comm
 
 ![Number of Investors vs Month](https://github.com/echotrade-app/whitepaper/assets/20872780/05f0897e-0862-47ac-b804-a57dac49be2b)
 
-
 ![avg ECTO Profit vs  month](https://github.com/echotrade-app/whitepaper/assets/20872780/4702e0db-8ec0-4d9e-92eb-95f47f7a520e)
 
-
-
 ## Vision
+
 In alignment with the EchoTrade roadmap, our vision revolves around the development of a comprehensive ecosystem that drives collaboration, innovation, and empowerment among traders and investors. As we embark on this journey, our initial focus is on launching the MVP product, a crucial milestone that lays the foundation for sustained growth. By the end of 2023, we envision a thriving ecosystem where traders and investors can seamlessly connect, breaking down barriers and fostering trust.
 
 A pivotal component of our vision is the ECTA Network, an innovative solution powered by blockchain technology. Through this network, we are poised to revolutionize profit sharing, providing traders and investors with unprecedented transparency into order and position details. By doing so, we aim to enhance trust and reliability within our ecosystem, ensuring that collaboration flourishes on a foundation of clear information and accountability.
