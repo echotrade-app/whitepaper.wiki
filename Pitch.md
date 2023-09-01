@@ -14,6 +14,10 @@ Investors are empowered to select their preferred baskets based on a range of pa
 
 ## Product
 
+EchoTrade is a hybrid platform that harmoniously integrates both centralized legal entities and decentralized smart contracts. This innovative fusion creates a transparent and secure environment where traders and investors can seamlessly collaborate to harness profit-generating opportunities.
+
+The profits derived from trading activities are meticulously distributed through smart contracts on the blockchain. This approach is designed to maximize transparency and foster trust within the ecosystem. Notably, the administrative share of this process is not confined to a select few; instead, it is shared among all ECTA token holders who have actively staked their tokens. These token holders receive their share of profits directly and promptly, ensuring that every profit-sharing event is a transparent and equitable experience for all participants.
+
 ## Market
 
 The total cryptocurrency market cap stands at an impressive $1,063,343M. Notably, as ECTA's foundation is established within the Tron Network, the total market cap of Tron approximates $6,797M. With a targeted $200M capitalization from this market, our ambition aligns with leveraging ECTA's unique value proposition. This approach enables us to envision a substantial contribution to the Tron network, fueling its growth and dynamics.
