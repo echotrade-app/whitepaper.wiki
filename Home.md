@@ -4,6 +4,7 @@ Welcome to ECTA Whitepaper.
 
 ## Table of Contents
 
+- [Home](https://github.com/echotrade-app/whitepaper/wiki)
 - [Pitch](https://github.com/echotrade-app/whitepaper/wiki/Pitch)
   - [Problem](https://github.com/echotrade-app/whitepaper/wiki/Pitch#problem)
   - [Solution](https://github.com/echotrade-app/whitepaper/wiki/Pitch#solution)
@@ -38,3 +39,9 @@ Welcome to ECTA Whitepaper.
   - [Feature Roadmap](https://github.com/echotrade-app/whitepaper/wiki/Roadmap#feature-roadmap)
 
 ---
+
+## Introduction
+
+ Research shows that approximately 76% of retail investors who enter financial markets with limited knowledge incur losses. Therefore, there is an interest among investors to collaborate with professional traders and financial experts to experience profitable investments. However, distrust, lack of transparency, complex financial calculations, and numerous other issues exist in the interactions between investors and financial experts, creating concerns for both parties.
+
+At EchoTrade, we have addressed these problems using blockchain technology, providing an open and transparent space for both sides. Investors can choose their financial experts with an informed perspective, while financial experts can engage in their activities without worries. To do this, all you need to do is connect your wallet and invest any desired amount in your preferred fund.
