@@ -6,7 +6,7 @@ The distribution of ECTA tokens is divided among different entities as follows:
 | ---------- | ----- | ------------------------------------- |
 | Investors  | 25%   | true (6 months lock, 2-year vesting) |
 | Company    | 20%   | true (6 months lock, 2-year vesting) |
-| Team       | 12%   | true (6 months lock, 2-year vesting) |
+| Team       | 12%   | true (0 months lock, 2.5-year vesting) |
 | Liquidity  | 15%   | true (6 months lock, 2-year vesting) |
 | Treasury   | 15%   | true (6 months lock, 2-year vesting) |
 | Capital    | 13%   | false                                 |
